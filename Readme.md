@@ -9,9 +9,22 @@ An intelligent, full-stack web application that orchestrates multiple AI agents 
 
 Built with **LangChain**, **FastAPI**, and a sleek, interactive frontend, this system acts as your personal AI research team, capable of taking a simple topic and turning it into a vetted, production-grade PDF report.
 
-**🔗 Live Project URL:** *(Update after deployment)*
+**🔗 Live Project URL:** [https://multi-agent-reasearch-assistent.onrender.com](https://multi-agent-reasearch-assistent.onrender.com)
 
-**🔗 GitHub Repository:** *(Update after pushing to GitHub)*
+**🔗 GitHub Repository:** [https://github.com/ashishjaiswar21/Multi_Agent_Reasearch_Assistent](https://github.com/ashishjaiswar21/Multi_Agent_Reasearch_Assistent)
+
+---
+
+## 📸 Application Preview
+
+### 🖥️ Studio Dashboard (Landing Page)
+![Landing Page](assets/Screenshot%20(22645).png)
+
+### 🤖 Multi-Agent Execution Pipeline (Asynchronous Parsing)
+![Processing State](assets/Screenshot%20(22646).png)
+
+### 📊 Synthesized Intelligence Report & Critic Review
+![Final Results View](assets/Screenshot%20(22648).png)
 
 ---
 
@@ -57,7 +70,6 @@ Built with **LangChain**, **FastAPI**, and a sleek, interactive frontend, this s
 # 🛠️ Technology Stack
 
 ## Backend
-
 - Python 3.10+
 - FastAPI
 - Uvicorn
@@ -67,12 +79,10 @@ Built with **LangChain**, **FastAPI**, and a sleek, interactive frontend, this s
 - BeautifulSoup4
 
 ## LLMs
-
 - Google Gemini
 - Mistral AI
 
 ## Frontend
-
 - HTML5
 - CSS3
 - JavaScript
@@ -86,7 +96,13 @@ Built with **LangChain**, **FastAPI**, and a sleek, interactive frontend, this s
 ```text
 multi-agent-research-studio/
 │
-├── static/
+├── assets/                     # Application screenshots for documentation
+│   ├── Screenshot (22645).png
+│   ├── Screenshot (22646).png
+│   ├── Screenshot (22647).png
+│   └── Screenshot (22648).png
+│
+├── static/                     # Frontend Assets
 │   ├── index.html
 │   ├── style.css
 │   └── script.js
@@ -97,8 +113,6 @@ multi-agent-research-studio/
 ├── main.py
 ├── requirements.txt
 └── .env
-```
-
 ---
 
 # ⚙️ Installation & Setup
@@ -106,7 +120,7 @@ multi-agent-research-studio/
 ## 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/your-username/multi-agent-research-studio.git
+git clone https://github.com/ashishjaiswar21/Multi_Agent_Reasearch_Assistent
 
 cd multi-agent-research-studio
 ```
@@ -293,7 +307,7 @@ GOOGLE_API_KEY=your_key
 https://github.com/ashishjaiswar21
 
 **LinkedIn:**
-(Add your LinkedIn URL)
+(https://www.linkedin.com/in/ashishjaiswar21/)
 
 ---
 
