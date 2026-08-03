@@ -10,7 +10,7 @@ app = FastAPI(title="Multi-Agent AI Research API")
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=["*"], # allows  React app to talk to FastAPI
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
@@ -38,6 +38,7 @@ async def handle_critique(payload: CritiqueRequest):
         critique = generate_critique(payload.report)
         return {"critique": critique}
     except Exception as e:
+        print(f"🚨 CRASH REPORT: {repr(e)}")
         raise HTTPException(status_code=500, detail=str(e))
 
 if os.path.exists("static"):

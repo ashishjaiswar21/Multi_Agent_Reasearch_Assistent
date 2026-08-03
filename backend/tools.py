@@ -30,7 +30,7 @@ def web_search(query:str)->str:
 
 # print(web_search.invoke("what are Latest news on Indian Rupees as compared to Us  Dollar ? "))
 
-print("\n--------------------------------------\n")
+# print("\n--------------------------------------\n")
 
 @tool 
 def scrape_url(url:str)->str:
@@ -51,6 +51,9 @@ def scrape_url(url:str)->str:
     except Exception as e:
         return f"could not scrape URL : {str(e)}"
 
-myUrl = "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/hollywoods-biggest-sequels-still-to-come-in-2026-from-toy-story-5-to-avengers-doomsday/photostory/131290281.cms"
-result = scrape_url.invoke(myUrl)
-# print(result)
+if __name__ == "__main__":
+    myUrl = "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/hollywoods-biggest-sequels-still-to-come-in-2026-from-toy-story-5-to-avengers-doomsday/photostory/131290281.cms"
+    result = scrape_url.invoke(myUrl)
+    print(result)
+    
+    
