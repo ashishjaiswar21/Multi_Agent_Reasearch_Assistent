@@ -10,7 +10,9 @@ An intelligent full-stack web application that orchestrates multiple AI agents t
 
 Built with FastAPI, LangChain, React, Vite, and Tailwind CSS, this project acts like a small AI research team that turns a topic prompt into a structured report with follow-up evaluation.
 
-Live project URL: [https://multi-agent-reasearch-assistent.onrender.com](https://multi-agent-reasearch-assistent.onrender.com)
+Frontend live URL: [https://multi-agent-reasearch-assistent-frontend.onrender.com](https://multi-agent-reasearch-assistent-frontend.onrender.com)
+
+Backend live URL: [https://multi-agent-reasearch-assistent.onrender.com](https://multi-agent-reasearch-assistent.onrender.com)
 
 GitHub repository: [https://github.com/ashishjaiswar21/Multi_Agent_Reasearch_Assistent](https://github.com/ashishjaiswar21/Multi_Agent_Reasearch_Assistent)
 
@@ -173,7 +175,7 @@ npm install
 Create `frontend/.env` from `frontend/.env.example` if you want to point the React app to a different backend URL.
 
 ```env
-VITE_API_BASE_URL=http://localhost:8000
+VITE_API_BASE_URL=https://multi-agent-reasearch-assistent.onrender.com
 ```
 
 ## Run The Application
@@ -256,6 +258,11 @@ cd frontend && npm install && npm run build
 ```
 
 Deploy the generated frontend build output using the platform that fits your setup.
+
+### Current Render URLs
+
+- Frontend: `https://multi-agent-reasearch-assistent-frontend.onrender.com`
+- Backend API: `https://multi-agent-reasearch-assistent.onrender.com`
 
 ## Future Improvements
 
