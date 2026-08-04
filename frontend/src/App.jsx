@@ -6,6 +6,10 @@ import Loader from './components/Loader';
 import ReportPanel from './components/ReportPanel';
 import CritiquePanel from './components/CritiquePanel';
 
+const API_BASE_URL = (
+  import.meta.env.VITE_API_BASE_URL || "http://localhost:8000"
+).replace(/\/+$/, "");
+
 const App = () => {
   const [topic, setTopic] = useState("");
   const [isLoading, setIsLoading] = useState(false);
@@ -40,14 +44,14 @@ const App = () => {
 
     try {
       // --- STAGE 1: DRAFT THE REPORT ---
-      const draftRes = await axios.post("http://localhost:8000/api/draft", { topic });
+      const draftRes = await axios.post(`${API_BASE_URL}/api/draft`, { topic });
       setReport(draftRes.data.report);
       setIsReportDone(true); // Reveal the report and critique panel
 
       // --- STAGE 2: GET CRITIQUE ---
       setStatusText("Vetting final draft against Critic agent parameters...");
       
-      const critiqueRes = await axios.post("http://localhost:8000/api/critique", { 
+      const critiqueRes = await axios.post(`${API_BASE_URL}/api/critique`, {
         report: draftRes.data.report 
       });
       setCritique(critiqueRes.data.critique);
